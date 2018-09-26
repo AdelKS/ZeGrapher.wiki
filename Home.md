@@ -1,1 +1,1 @@
-Welcome to the ZeGrapher wiki!
+Welcome to ZeGrapher's wiki!
