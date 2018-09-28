@@ -22,3 +22,5 @@
 * Allow adding arbitrary math objects with arbitrary names
   * Maybe involve some big code change, that has been started in the "restructuring" branch
 
+* Take into account hardware considerations for computing a numerical derivative, ref [here](https://en.wikipedia.org/wiki/Numerical_differentiation)
+
